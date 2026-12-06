@@ -308,7 +308,7 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 14px; max-width: 
 <link rel="alternate" hreflang="en" href="https://amirmasoude.com/works/configurator.html" />
   <link rel="alternate" hreflang="de" href="https://amirmasoude.com/de/works/configurator.html" />
   <link rel="alternate" hreflang="x-default" href="https://amirmasoude.com/works/configurator.html" />
-  <style>.lang-switch{display:inline-flex;align-items:center;justify-content:center;height:32px;min-width:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:rgba(240,238,233,.72);font-size:13px;font-weight:600;letter-spacing:.5px;text-decoration:none;transition:color .2s,border-color .2s}.lang-switch:hover{color:#F0EEE9;border-color:rgba(255,255,255,.3)}.nav__end{display:flex;align-items:center;gap:8px}.nav__back,.nav__cv{white-space:nowrap}</style>
+  <style>.lang-seg{display:inline-flex;align-items:center;padding:3px;border-radius:999px;border:1px solid rgba(255,255,255,.12);flex-shrink:0}.lang-seg a,.lang-seg span{display:inline-flex;align-items:center;justify-content:center;height:26px;min-width:34px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.5px;color:rgba(240,238,233,.5);text-decoration:none;transition:color .2s}.lang-seg a:hover{color:#F0EEE9}.lang-seg [aria-current]{background:#F0EEE9;color:#0A0A0A}.nav__end{display:flex;align-items:center;gap:12px}.nav__back,.nav__cv{white-space:nowrap}.nav__cv{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 16px;border-radius:999px;background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#F0EEE9!important;font-size:13px;font-weight:600;transition:border-color .2s,background .2s}.nav__cv:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.04)}.nav__right{gap:4px}.nav__right .nav__pill{border:0;padding:0 12px;color:rgba(240,238,233,.72)}.nav__right .nav__pill:hover{color:#F0EEE9}.nav__right .lang-seg{margin:0 8px 0 16px}.lang-seg--m{display:none!important}@media (max-width:1024px){.lang-seg--m{display:inline-flex!important;margin-left:auto;margin-right:14px}}</style>
 <style>.hero h1{font-size:clamp(44px,6.2vw,88px);hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}</style>
 </head>
 <body>
@@ -327,7 +327,7 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 14px; max-width: 
       </a>
     </div>
     <div class="nav__right">
-      <span class="nav__end"><a href="/works/configurator.html" class="lang-switch" hreflang="en" lang="en" aria-label="English version">EN</a><a href="https://drive.google.com/file/d/1v95PNrUq3GGAAFtNv8rxzctYXkbnbcL2/view?usp=drive_link" target="_blank" rel="noopener" class="nav__cv">Lebenslauf <i data-lucide="external-link"></i></a></span>
+      <span class="nav__end"><div class="lang-seg" role="group" aria-label="Sprache"><a href="/works/configurator.html" hreflang="en" lang="en" aria-label="English version">EN</a><span aria-current="true" lang="de">DE</span></div><a href="https://drive.google.com/file/d/1v95PNrUq3GGAAFtNv8rxzctYXkbnbcL2/view?usp=drive_link" target="_blank" rel="noopener" class="nav__cv">Lebenslauf <i data-lucide="external-link"></i></a></span>
     </div>
   </div>
 </nav>
