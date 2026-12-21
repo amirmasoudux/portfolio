@@ -309,6 +309,7 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 14px; max-width: 
   <link rel="alternate" hreflang="de" href="https://amirmasoude.com/de/works/configurator.html" />
   <link rel="alternate" hreflang="x-default" href="https://amirmasoude.com/works/configurator.html" />
   <style>.lang-seg{display:inline-flex;align-items:center;padding:3px;border-radius:999px;border:1px solid rgba(255,255,255,.12);flex-shrink:0}.lang-seg a,.lang-seg span{display:inline-flex;align-items:center;justify-content:center;height:26px;min-width:34px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.5px;color:rgba(240,238,233,.5);text-decoration:none;transition:color .2s}.lang-seg a:hover{color:#F0EEE9}.lang-seg [aria-current]{background:#F0EEE9;color:#0A0A0A}.nav__end{display:flex;align-items:center;gap:12px}.nav__back,.nav__cv{white-space:nowrap}.nav__cv{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 16px;border-radius:999px;background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#F0EEE9!important;font-size:13px;font-weight:600;transition:border-color .2s,background .2s}.nav__cv:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.04)}.nav__right{gap:4px}.nav__right .nav__pill{border:0;padding:0 12px;color:rgba(240,238,233,.72)}.nav__right .nav__pill:hover{color:#F0EEE9}.nav__right .lang-seg{margin:0 8px 0 16px}.lang-seg--m{display:none!important}@media (max-width:1024px){.lang-seg--m{display:inline-flex!important;margin-left:auto;margin-right:14px}}</style>
+<style>.shot{margin-inline:0}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:1000px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat b{font-size:32px}}@media (max-width:860px){.stats{grid-template-columns:1fr}}@media (max-width:640px){.nav__left{gap:12px}.nav__end{gap:8px}.nav__cv{height:32px;padding:0 12px;font-size:12px}}@media (max-width:480px){.nav__back-t{display:none}}</style>
 </head>
 <body>
 
@@ -316,9 +317,9 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 14px; max-width: 
 <nav class="nav" id="nav">
   <div class="wrap">
     <div class="nav__left">
-      <a href="../index.html#work" class="nav__back">
+      <a href="../index.html#work" class="nav__back" aria-label="All work">
         <i data-lucide="arrow-left"></i>
-        All work
+        <span class="nav__back-t">All work</span>
       </a>
       <div class="nav__sep"></div>
       <a href="../index.html" class="nav__logo">
@@ -370,7 +371,6 @@ figcaption { font-size: 14px; color: var(--ink-3); margin-top: 14px; max-width: 
   <div class="stats">
     <div class="stat"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></span><b>4 months</b><span>From audit to developer hand-off</span></div>
     <div class="stat"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span><b>3 phases</b><span>Evaluation, concept, design and delivery</span></div>
-    <div class="stat"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><b>50%</b><span>Task success in the internal test of the old flow</span></div>
     <div class="stat"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"/><path d="M10 19v-3.96 3.15"/><path d="M7 19h5"/><rect width="6" height="10" x="16" y="12" rx="2"/></svg></span><b>3 viewports</b><span>Designed for desktop, tablet and mobile</span></div>
   </div>
 </div></section>
