@@ -270,7 +270,6 @@
       display: flex; align-items: flex-end;
       justify-content: space-between; gap: 24px;
       margin-bottom: 40px; padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
     }
     .section-label {
       font-size: 13px; font-weight: 600; letter-spacing: 2.5px;
@@ -291,10 +290,10 @@
     .project {
       display: grid; grid-template-columns: 1fr 1fr;
       gap: 0;
-      border: 1px solid var(--border);
+      border: 1px solid transparent;
       border-radius: var(--r);
       overflow: hidden;
-      margin-bottom: 32px;
+      margin-bottom: 96px;
       text-decoration: none; color: inherit;
       transition: border-color 0.25s, box-shadow 0.25s;
       position: relative;
@@ -369,10 +368,11 @@
     .project__for { font-size: 17px; color: var(--ink-2); line-height: 1.6; max-width: 420px; }
     .project__result { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 15px; font-weight: 500; color: var(--ink); }
     .project__result i[data-lucide] { width: 16px; height: 16px; color: var(--ink-3); }
-    .project__bottom--end { justify-content: flex-end; }
+    .project__bottom--end { justify-content: flex-start; }
     .project__btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 999px; border: 1.5px solid var(--border); color: var(--ink); background: transparent; font-size: 14px; font-weight: 600; transition: background 0.2s, color 0.2s, border-color 0.2s; }
     .project__btn i[data-lucide] { width: 15px; height: 15px; }
-    .project__btn:hover, .project:focus-visible .project__btn { background: var(--accent); border-color: var(--accent); color: #0A0A0A; }
+    .project:hover .project__btn, .project:focus-visible .project__btn { background: var(--accent); border-color: var(--accent); color: #0A0A0A; }
+
 
     /* ── Mockup card scoped resets ───────────────────────── */
     #ae-c1 div, #ae-c1 span,
@@ -1235,5 +1235,21 @@
   lucide.createIcons();
 </script>
 
+<script>
+(function(){
+  var REST=0.85;
+  function anims(card){var img=card.querySelector('.project__image');return img?img.getAnimations({subtree:true}):[];}
+  function rest(card){anims(card).forEach(function(a){var d=a.effect&&a.effect.getTiming().duration;if(typeof d==='number'){a.pause();a.currentTime=d*REST;}});}
+  function play(card){anims(card).forEach(function(a){a.currentTime=0;a.play();});}
+  function init(){document.querySelectorAll('.project').forEach(function(card){
+    rest(card);
+    card.addEventListener('mouseenter',function(){play(card);});
+    card.addEventListener('mouseleave',function(){rest(card);});
+    card.addEventListener('focus',function(){play(card);});
+    card.addEventListener('blur',function(){rest(card);});
+  });}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}
+})();
+</script>
 </body>
 </html>
