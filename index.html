@@ -366,6 +366,13 @@
     }
     .project:hover .project__image { border-color: rgba(255,255,255,0.14); }
     .project__image > div { width: 100%; flex-shrink: 0; }
+    .project__for { font-size: 17px; color: var(--ink-2); line-height: 1.6; max-width: 420px; }
+    .project__result { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 15px; font-weight: 500; color: var(--ink); }
+    .project__result i[data-lucide] { width: 16px; height: 16px; color: var(--ink-3); }
+    .project__bottom--end { justify-content: flex-end; }
+    .project__btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 999px; border: 1.5px solid var(--border); color: var(--ink); background: transparent; font-size: 14px; font-weight: 600; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+    .project__btn i[data-lucide] { width: 15px; height: 15px; }
+    .project__btn:hover, .project:focus-visible .project__btn { background: var(--accent); border-color: var(--accent); color: #0A0A0A; }
 
     /* ── Mockup card scoped resets ───────────────────────── */
     #ae-c1 div, #ae-c1 span,
@@ -874,28 +881,19 @@
         <div>
           <p class="section-label">Selected work</p>
           <h2 class="section-title">Case studies</h2>
-          <p class="section-subcopy">A systematic approach to complex problems. Most work is confidential. These cases reflect my process from deep analysis to measurable business impact.</p>
         </div>
       </div>
 
       <!-- Project 01 -->
-      <a href="works/configurator.html" class="project reveal" aria-label="Case study 1: From Friction to Flow — Telecom configurator redesign">
+      <a href="works/configurator.html" class="project reveal" aria-label="Case study: Online Product Configurator">
         <div class="project__content">
           <div class="project__top">
-            <p class="project__num" aria-hidden="true">01 / 04</p>
-            <div class="project__tags">
-              <span class="tag">telvia</span>
-              <span class="tag">Product Configurator</span>
-              <span class="tag">UX Strategy</span>
-            </div>
-            <h3 class="project__title">From Friction<br>to Flow</h3>
-            <p style="font-size:12px;color:var(--ink-3);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-top:6px;margin-bottom:14px;">Telecom · Product Configurator</p>
-            <p class="project__desc">Redesigning a complex enterprise configuration tool to eliminate cognitive overload and minimize drop-offs throughout the purchasing journey.</p>
-            <p class="project__ownership">UX/UI Design · Collaborative Execution</p>
+            <h3 class="project__title">Online Product Configurator</h3>
+            <p class="project__for">For customers buying an internet plan online</p>
+            <p class="project__result"><i data-lucide="trending-up" aria-hidden="true"></i>Higher engagement, fewer support requests</p>
           </div>
-          <div class="project__bottom">
-            <span class="project__metric">↗ Validated Funnel Optimization</span>
-            <span class="project__arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
+          <div class="project__bottom project__bottom--end">
+            <span class="project__btn">View case study <i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
           </div>
         </div>
         <div class="project__image">
@@ -941,136 +939,15 @@
       </a>
 
       <!-- Project 02 -->
-      <a href="works/openapi.html" class="project reveal" aria-label="Case study 2: Making the Abstract Tangible — Open API platform redesign">
+      <a href="works/camino.html" class="project reveal" aria-label="Case study: Fibre Permit Management Platform, password protected">
         <div class="project__content">
           <div class="project__top">
-            <p class="project__num" aria-hidden="true">02 / 04</p>
-            <div class="project__tags">
-              <span class="tag">Finnotech</span>
-              <span class="tag">B2B Platform</span>
-              <span class="tag">Experience Design</span>
-            </div>
-            <h3 class="project__title">Making the<br>Abstract Tangible</h3>
-            <p style="font-size:12px;color:var(--ink-3);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-top:6px;margin-bottom:14px;">Fintech · Open API Platform</p>
-            <p class="project__desc">Reframing a highly competitive Open API portal from complex, dense technical features into outcome-driven business values for non-technical executives.</p>
-            <p class="project__ownership">UX Strategy & Concept Development</p>
+            <h3 class="project__title">Fibre Permit Management Platform</h3>
+            <p class="project__for">For telecom teams securing land rights to build fibre networks</p>
+            <p class="project__result"><i data-lucide="trending-up" aria-hidden="true"></i>Smoother collaboration, faster rollout</p>
           </div>
-          <div class="project__bottom">
-            <span class="project__metric">↗ +70% Enterprise Conversion Lift</span>
-            <span class="project__arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
-          </div>
-        </div>
-        <div class="project__image">
-          <div id="ae-c2" style="width:100%;height:280px;border-radius:10px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,0.5);display:flex;flex-direction:column;">
-            <div style="background:#111;padding:9px 16px;border-bottom:1px solid #222;flex-shrink:0;">
-              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(240,238,233,0.4);">platform.openapi.io/dashboard</span>
-            </div>
-            <div style="background:#0A0A0A;flex:1;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;">
-              <div>
-                <div style="font-size:9px;letter-spacing:0.09em;color:rgba(240,238,233,0.4);margin-bottom:8px;">ENTERPRISE CONVERSIONS</div>
-                <div style="font-size:40px;font-weight:700;color:#F0EEE9;line-height:1;margin-bottom:4px;">+70%</div>
-              </div>
-              <div style="display:flex;align-items:flex-end;gap:12px;height:96px;position:relative;">
-                <div style="position:absolute;bottom:20px;left:0;right:0;height:1px;background:#1f1f1f;"></div>
-                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
-                  <div style="width:100%;border-radius:3px 3px 0 0;background:#2a2a2a;animation:ae2-b0 3.2s 0s ease-in-out infinite;"></div>
-                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q1</span>
-                </div>
-                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
-                  <div style="width:100%;border-radius:3px 3px 0 0;background:#2a2a2a;animation:ae2-b1 3.2s 0.2s ease-in-out infinite;"></div>
-                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q2</span>
-                </div>
-                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
-                  <div style="width:100%;border-radius:3px 3px 0 0;background:#2a2a2a;animation:ae2-b2 3.2s 0.4s ease-in-out infinite;"></div>
-                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q3</span>
-                </div>
-                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
-                  <div style="width:100%;border-radius:3px 3px 0 0;background:#C8FF57;animation:ae2-b3 3.2s 0.6s ease-in-out infinite;"></div>
-                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q4</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <!-- Project 03 -->
-      <a href="works/customerclub.html" class="project reveal" aria-label="Case study 3: Driving Loyalty — Bank customer club gamification">
-        <div class="project__content">
-          <div class="project__top">
-            <p class="project__num" aria-hidden="true">03 / 04</p>
-            <div class="project__tags">
-              <span class="tag">Regional Bank</span>
-              <span class="tag">Loyalty Dashboard</span>
-              <span class="tag">Gamification</span>
-            </div>
-            <h3 class="project__title">Driving<br>Loyalty</h3>
-            <p style="font-size:12px;color:var(--ink-3);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-top:6px;margin-bottom:14px;">Financial Services · Customer Club</p>
-            <p class="project__desc">Transforming an opaque point-calculation logic into a visual, transparent dashboard that drives engagement and reduces call center inquiries.</p>
-            <p class="project__ownership">UX Design & Concept Development</p>
-          </div>
-          <div class="project__bottom">
-            <span class="project__metric">↗ Double-Digit Redemption Spike</span>
-            <span class="project__arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
-          </div>
-        </div>
-        <div class="project__image">
-          <div id="ae-c3" style="width:100%;height:280px;border-radius:10px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,0.5);display:flex;flex-direction:column;">
-            <div style="background:#111;padding:9px 16px;border-bottom:1px solid #222;flex-shrink:0;">
-              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(240,238,233,0.4);">bank.customerclub.app</span>
-            </div>
-            <div style="background:#0A0A0A;flex:1;display:flex;overflow:hidden;">
-              <div style="width:44px;flex-shrink:0;background:#141414;border-right:1px solid #1e1e1e;display:flex;flex-direction:column;align-items:center;padding:18px 0;gap:14px;">
-                <div style="width:20px;height:20px;border-radius:6px;animation:ae3-nav0 4.5s ease-in-out infinite;"></div>
-                <div style="width:20px;height:20px;border-radius:6px;animation:ae3-nav1 4.5s ease-in-out infinite;"></div>
-                <div style="width:20px;height:20px;border-radius:6px;animation:ae3-nav2 4.5s ease-in-out infinite;"></div>
-                <div style="width:20px;height:20px;border-radius:6px;background:#2a2a2a;"></div>
-              </div>
-              <div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:10px;">
-                <div style="display:flex;gap:10px;flex:1;">
-                  <div style="flex:1.4;background:#141414;border:1px solid #222;border-radius:8px;padding:14px;display:flex;flex-direction:column;justify-content:center;">
-                    <div style="font-size:9px;color:rgba(240,238,233,0.4);letter-spacing:0.09em;margin-bottom:8px;">REWARD BALANCE</div>
-                    <div style="font-size:26px;font-weight:700;color:#C8FF57;line-height:1;margin-bottom:5px;">71,800</div>
-                    <div style="font-size:10px;color:rgba(240,238,233,0.45);">+12% this month</div>
-                  </div>
-                  <div style="flex:1;background:#141414;border:1px solid #222;border-radius:8px;display:flex;align-items:center;justify-content:center;">
-                    <svg viewBox="0 0 36 36" style="width:60px;height:auto;transform:rotate(-90deg);display:block;">
-                      <circle cx="18" cy="18" r="15.5" fill="none" stroke="#222" stroke-width="4"/>
-                      <circle cx="18" cy="18" r="15.5" fill="none" stroke="#F0EEE9" stroke-width="4" stroke-linecap="round" style="animation:ae3-donut 4s ease-out infinite;"/>
-                    </svg>
-                  </div>
-                </div>
-                <div style="flex:1;background:#141414;border:1px solid #222;border-radius:8px;padding:12px 14px;">
-                  <div style="font-size:9px;color:rgba(240,238,233,0.4);margin-bottom:8px;">Earning momentum</div>
-                  <svg viewBox="0 0 200 36" style="width:100%;height:32px;display:block;overflow:visible;">
-                    <polyline points="0,32 40,24 80,28 120,14 160,7 200,2" fill="none" stroke="rgba(240,238,233,0.06)" stroke-width="2"/>
-                    <polyline points="0,32 40,24 80,28 120,14 160,7 200,2" fill="none" stroke="#F0EEE9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:300;animation:ae3-line 4s ease-out infinite;"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <!-- Project 04 — Camino (password protected) -->
-      <a href="works/camino.html" class="project reveal" aria-label="Case study 4: Optimizing Administrative Flow — password protected">
-        <div class="project__content">
-          <div class="project__top">
-            <p class="project__num">04 / 04</p>
-            <div class="project__tags">
-              <span class="tag tag--active">Telecom</span>
-              <span class="tag">Enterprise UX</span>
-              <span class="tag">Workflow</span>
-            </div>
-            <h3 class="project__title">Optimizing<br>Administrative Flow</h3>
-            <p class="project__desc">
-              Designed an end-to-end workflow tool that enables Deutsche Telekom to manage thousands of permit applications across Germany.
-            </p>
-          </div>
-          <div class="project__bottom">
-            <span class="project__metric">🔒 Password protected (NDA)</span>
-            <span class="project__arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
+          <div class="project__bottom project__bottom--end">
+            <span class="project__btn">Request access <i data-lucide="lock" aria-hidden="true"></i></span>
           </div>
         </div>
         <div class="project__image">
@@ -1139,6 +1016,102 @@
         </div>
       </a>
 
+      <!-- Project 03 -->
+      <a href="works/customerclub.html" class="project reveal" aria-label="Case study: Customer Club Dashboard">
+        <div class="project__content">
+          <div class="project__top">
+            <h3 class="project__title">Customer Club Dashboard</h3>
+            <p class="project__for">For members of a regional bank's loyalty program</p>
+            <p class="project__result"><i data-lucide="trending-up" aria-hidden="true"></i>40% higher user retention</p>
+          </div>
+          <div class="project__bottom project__bottom--end">
+            <span class="project__btn">View case study <i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+          </div>
+        </div>
+        <div class="project__image">
+          <div id="ae-c3" style="width:100%;height:280px;border-radius:10px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,0.5);display:flex;flex-direction:column;">
+            <div style="background:#111;padding:9px 16px;border-bottom:1px solid #222;flex-shrink:0;">
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(240,238,233,0.4);">bank.customerclub.app</span>
+            </div>
+            <div style="background:#0A0A0A;flex:1;display:flex;overflow:hidden;">
+              <div style="width:44px;flex-shrink:0;background:#141414;border-right:1px solid #1e1e1e;display:flex;flex-direction:column;align-items:center;padding:18px 0;gap:14px;">
+                <div style="width:20px;height:20px;border-radius:6px;animation:ae3-nav0 4.5s ease-in-out infinite;"></div>
+                <div style="width:20px;height:20px;border-radius:6px;animation:ae3-nav1 4.5s ease-in-out infinite;"></div>
+                <div style="width:20px;height:20px;border-radius:6px;animation:ae3-nav2 4.5s ease-in-out infinite;"></div>
+                <div style="width:20px;height:20px;border-radius:6px;background:#2a2a2a;"></div>
+              </div>
+              <div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:10px;">
+                <div style="display:flex;gap:10px;flex:1;">
+                  <div style="flex:1.4;background:#141414;border:1px solid #222;border-radius:8px;padding:14px;display:flex;flex-direction:column;justify-content:center;">
+                    <div style="font-size:9px;color:rgba(240,238,233,0.4);letter-spacing:0.09em;margin-bottom:8px;">REWARD BALANCE</div>
+                    <div style="font-size:26px;font-weight:700;color:#C8FF57;line-height:1;margin-bottom:5px;">71,800</div>
+                    <div style="font-size:10px;color:rgba(240,238,233,0.45);">+12% this month</div>
+                  </div>
+                  <div style="flex:1;background:#141414;border:1px solid #222;border-radius:8px;display:flex;align-items:center;justify-content:center;">
+                    <svg viewBox="0 0 36 36" style="width:60px;height:auto;transform:rotate(-90deg);display:block;">
+                      <circle cx="18" cy="18" r="15.5" fill="none" stroke="#222" stroke-width="4"/>
+                      <circle cx="18" cy="18" r="15.5" fill="none" stroke="#F0EEE9" stroke-width="4" stroke-linecap="round" style="animation:ae3-donut 4s ease-out infinite;"/>
+                    </svg>
+                  </div>
+                </div>
+                <div style="flex:1;background:#141414;border:1px solid #222;border-radius:8px;padding:12px 14px;">
+                  <div style="font-size:9px;color:rgba(240,238,233,0.4);margin-bottom:8px;">Earning momentum</div>
+                  <svg viewBox="0 0 200 36" style="width:100%;height:32px;display:block;overflow:visible;">
+                    <polyline points="0,32 40,24 80,28 120,14 160,7 200,2" fill="none" stroke="rgba(240,238,233,0.06)" stroke-width="2"/>
+                    <polyline points="0,32 40,24 80,28 120,14 160,7 200,2" fill="none" stroke="#F0EEE9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:300;animation:ae3-line 4s ease-out infinite;"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <!-- Project 04 -->
+      <a href="works/openapi.html" class="project reveal" aria-label="Case study: Open Banking API Sales Tool">
+        <div class="project__content">
+          <div class="project__top">
+            <h3 class="project__title">Open Banking API Sales Tool</h3>
+            <p class="project__for">For Finnotech's sales team and the business clients they pitch to</p>
+            <p class="project__result"><i data-lucide="trending-up" aria-hidden="true"></i>70%+ more partner conversion</p>
+          </div>
+          <div class="project__bottom project__bottom--end">
+            <span class="project__btn">View case study <i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+          </div>
+        </div>
+        <div class="project__image">
+          <div id="ae-c2" style="width:100%;height:280px;border-radius:10px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,0.5);display:flex;flex-direction:column;">
+            <div style="background:#111;padding:9px 16px;border-bottom:1px solid #222;flex-shrink:0;">
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:rgba(240,238,233,0.4);">platform.openapi.io/dashboard</span>
+            </div>
+            <div style="background:#0A0A0A;flex:1;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;">
+              <div>
+                <div style="font-size:9px;letter-spacing:0.09em;color:rgba(240,238,233,0.4);margin-bottom:8px;">ENTERPRISE CONVERSIONS</div>
+                <div style="font-size:40px;font-weight:700;color:#F0EEE9;line-height:1;margin-bottom:4px;">+70%</div>
+              </div>
+              <div style="display:flex;align-items:flex-end;gap:12px;height:96px;position:relative;">
+                <div style="position:absolute;bottom:20px;left:0;right:0;height:1px;background:#1f1f1f;"></div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
+                  <div style="width:100%;border-radius:3px 3px 0 0;background:#2a2a2a;animation:ae2-b0 3.2s 0s ease-in-out infinite;"></div>
+                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q1</span>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
+                  <div style="width:100%;border-radius:3px 3px 0 0;background:#2a2a2a;animation:ae2-b1 3.2s 0.2s ease-in-out infinite;"></div>
+                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q2</span>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
+                  <div style="width:100%;border-radius:3px 3px 0 0;background:#2a2a2a;animation:ae2-b2 3.2s 0.4s ease-in-out infinite;"></div>
+                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q3</span>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;">
+                  <div style="width:100%;border-radius:3px 3px 0 0;background:#C8FF57;animation:ae2-b3 3.2s 0.6s ease-in-out infinite;"></div>
+                  <span style="font-size:10px;color:rgba(240,238,233,0.35);">Q4</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </a>
     </div>
   </section>
 
